@@ -13,10 +13,10 @@ the organization's front page, and repositories without their own
 `ISSUE_TEMPLATE/` inherit `config.yml` from here.
 
 `config.yml` carries no issue forms — only `blank_issues_enabled: false` and
-three contact links. Almost everything in this organization is private, and the
-public repositories are documentation rather than software with a bug tracker,
-so the useful default is to route a would-be issue to support instead of
-collecting it in a repository nobody triages.
+three contact links. Almost everything in this organization is private, and
+`mcp-setup` — the one public repository — is documentation rather than software
+with a bug tracker, so the useful default is to route a would-be issue to
+support instead of collecting it in a repository nobody triages.
 
 ## Why the logo lives here
 
@@ -25,5 +25,6 @@ public repositories only. `design` is private, so a profile pointing at it
 renders a broken image for every visitor. The icon in `profile/assets/` is a
 copy kept here for that reason.
 
-The copy came from `ad.miniaccountant.app/assets/img/logo.png`. When the icon
-changes on the site, refresh the copy here to match.
+The copy is the organization avatar, from
+`avatars.githubusercontent.com/u/117462485`. When the avatar changes, refresh
+the copy here to match.

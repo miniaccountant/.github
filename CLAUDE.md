@@ -12,10 +12,15 @@ ISSUE_TEMPLATE/config.yml  shared issue config — no forms, contact links only
 ## Rules for editing the profile
 
 **No links to private repositories.** This page is public; `mobile`, `webapp`,
-`functions`, `firebase`, `admin`, `api`, `ad` and `design` are not. A link to
-one renders as a 404 for every visitor outside the organization, and the profile
-is the first page anyone sees. **Only `mcp-setup` and `bigquery-views` are
-public** — link those two and nothing else in the organization.
+`functions`, `firebase`, `admin`, `api`, `ad`, `design` and `bigquery-views` are
+not. A link to one renders as a 404 for every visitor outside the organization,
+and the profile is the first page anyone sees. **Only `mcp-setup` is public** —
+link it and nothing else in the organization.
+
+`bigquery-views` was public until it was not, and the profile listed it in the
+repositories table for exactly that long. The Looker and BigQuery integration is
+still a real feature and the profile still says so — it just describes it
+instead of linking the repository behind it.
 
 Anything the profile needs from the product links to the site rather than to the
 repository behind it. `ad.miniaccountant.app` is served out of the private `ad`
@@ -45,14 +50,21 @@ check the asset's content type.
 
 `raw.githubusercontent.com` serves public repositories only, so a profile
 pointing at the private `design` repository loads nothing. The icon in
-`profile/assets/` is a copy kept here for that reason, taken from
-`ad.miniaccountant.app/assets/img/logo.png`.
+`profile/assets/` is a copy kept here for that reason.
 
-The site stays the source of truth. When the icon changes there, refresh this
-copy — it will not update itself. There is only one variant, and it is a
-transparent PNG that reads on both light and dark backgrounds, so the profile
-uses a plain `<img>` rather than a `<picture>` with a dark-mode source. If a
-dedicated dark lockup ever exists, that is the point to switch.
+The copy is the organization avatar, taken from
+`avatars.githubusercontent.com/u/117462485`. The avatar is the source of truth:
+when it changes, refresh this copy, because it will not update itself. Linking
+that URL directly would avoid the drift, but keeping the copy is what makes the
+profile independent of the account's current avatar and consistent with how the
+other organizations do it.
+
+It is 460×460 and displayed at 120. Note it has **no alpha** — the light grey
+background is baked in, so it renders as a light square on GitHub's dark theme.
+That is the avatar as it exists, not a mistake to fix here; fix it in `design`
+and re-export if it ever matters. For the same reason the profile uses a plain
+`<img>` rather than a `<picture>` with a dark-mode source: there is only one
+variant to point at.
 
 ## Tone
 

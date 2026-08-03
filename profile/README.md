@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/miniaccountant/.github/main/profile/assets/mini-accountant-icon-256.png" width="120" alt="Mini Accountant">
+  <img src="https://raw.githubusercontent.com/miniaccountant/.github/main/profile/assets/mini-accountant-avatar-460.png" width="120" alt="Mini Accountant">
 
   <h3>Mini Accountant</h3>
 
@@ -77,10 +77,9 @@ should outlive your subscription to anything, including this.
 | | Contents |
 |---|---|
 | **[mcp-setup](https://github.com/miniaccountant/mcp-setup)** | Connecting Claude, Cursor and other MCP clients to the hosted MCP server |
-| **[bigquery-views](https://github.com/miniaccountant/bigquery-views)** | Query archive for the BigQuery views behind Looker reporting |
 
-Those two are the public surface. The applications, the backend, the portals and
-the brand are separate and closed, and are not linked from here — a link to a
+That is the public surface. The applications, the backend, the portals and the
+brand are separate and closed, and are not linked from here — a link to a
 private repository is a 404 for everyone outside the organization, which is a
 poor first thing to hand a visitor.
 

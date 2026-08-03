@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security vulnerability
+    url: mailto:support@miniaccountant.app
+    about: Report privately. Do not open a public issue.
+  - name: Support, questions and feature requests
+    url: mailto:support@miniaccountant.app
+    about: Anything about the apps themselves — we do not track those here.
+  - name: Connecting an MCP client
+    url: https://github.com/miniaccountant/mcp-setup
+    about: Setup for Claude, Cursor and other MCP-compatible clients.

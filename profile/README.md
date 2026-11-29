@@ -62,12 +62,15 @@ BigQuery when the built-in reports run out.
 and expenses folded into the same calculation. A number you type by hand is a
 number that goes stale.
 
-**Currency conversion has three honest answers.** Automatic rates, a rate you
-enter yourself, or rates from a server you run. Businesses that care about the
+**Currency conversion has three honest answers.** Automatic rates from a
+central bank or the market, a rate you enter yourself, or rates from a server
+you run. Businesses that care about the
 exact rate on the exact day care enough to control where it comes from.
 
-**Invoices leave as files.** PDF you can send, print or archive. Your records
-should outlive your subscription to anything, including this.
+**Invoices leave as files.** Issue an invoice and its PDF is kept as you sent
+it; receipts, contracts and scans sit beside the invoice or expense they belong
+to, and a whole period downloads as one ZIP. Your records should outlive your
+subscription to anything, including this.
 
 **The whole app speaks your language.** English, Français, Deutsch, Español,
 日本語 and more — the interface and the documents both.
@@ -87,7 +90,7 @@ poor first thing to hand a visitor.
 
 Questions, feature requests and problems: **support@miniaccountant.app**, or
 start from the [FAQ and feature list](https://ad.miniaccountant.app). There is
-also a [user manual](https://miniaccountant.app/storage/manual.pdf).
+also a [user guide](https://miniaccountant.app/manual).
 
 Found something that exposes another account's data? Mail it to the same address
 rather than opening a public issue.
